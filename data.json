@@ -1,0 +1,40 @@
+{
+  "scraped_at_utc": "2026-07-23T21:23:12+00:00",
+  "source": "https://mpb.rks-gov.net/",
+  "border_flow": {
+    "source_last_updated": "23/07/2026 21:23:12",
+    "crossings": [
+      {"crossing":"Bërnjak","vehicles":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Dheu i Bardhë","vehicles":{"entry_min":"30","exit_min":"60","queue_entry_m":"200","queue_exit_m":"400"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Glloboqicë","vehicles":{"entry_min":"05","exit_min":"05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Hani i Elezit","vehicles":{"entry_min":"15","exit_min":"15","queue_entry_m":"100","queue_exit_m":"100"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Jarinje","vehicles":{"entry_min":"10","exit_min":"05-10","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Kullë","vehicles":{"entry_min":"04-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Merdarë","vehicles":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Muçibabë","vehicles":{"entry_min":"60","exit_min":"60","queue_entry_m":"400","queue_exit_m":"400"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Mutivodë","vehicles":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Qafë e Morinës","vehicles":{"entry_min":"02-03","exit_min":"02-03","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Qafë e Prushit","vehicles":{"entry_min":"02-03","exit_min":"02-03","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Stançiq","vehicles":{"entry_min":"05","exit_min":"05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}},
+      {"crossing":"Vërmicë","vehicles":{"entry_min":"05-10","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"},"trucks":{"entry_min":"03-05","exit_min":"03-05","queue_entry_m":"0","queue_exit_m":"0"}}
+    ]
+  },
+  "road_conditions": {
+    "source_last_updated": "23/07/2026 20:04:16",
+    "roads": [
+      {"road":"Mitrovicë - Bërnjak","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Gjakovë – Q.Morinë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Gjakovë - Q.Prushit","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Gjilan - Dheu i Bardhë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Fush-Pajtimit - Glloboçicë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Kaçanik - Hani i Elezit","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Mitrovicë - Jarinje","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Pejë – Kullë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Prishtinë - Mutivodë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Gjilan - Muçibabë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Podujevë - Merdarë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Stançiq - Gjilan","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"},
+      {"road":"Prizren - Vërmicë","snow":"Jo","ice":"Jo","fog":"Jo","landslide":"Jo","passable":"E kalueshme"}
+    ]
+  }
+}
